@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1-misal"/>
+        <attribute name="authors" value="8Jup2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 04:35:58 "/>
+        <attribute name="created" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDoxNDoyNiAiOzIzODQ="/>
+        <attribute name="edited" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDozNTo1OCAiOzE7MjUwMA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, d" type="Real" array="False" size=""/>
+            <declare name="c" type="String" array="False" size=""/>
+            <assign variable="b" expression="1"/>
+            <while expression="b&gt;0">
+                <output expression="&quot;San kiritin&quot;" newline="True"/>
+                <input variable="a"/>
+                <if expression="a&lt;0">
+                    <then>
+                        <output expression="&quot;Bul minus san&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="a % 2=0">
+                            <then>
+                                <output expression="&quot;Bul jup san&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;bul taq san&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Jane san kiritesizbe (Awa/Yaq)&quot;" newline="True"/>
+                <input variable="c"/>
+                <if expression="c=&quot;Awa&quot;">
+                    <then>
+                        <assign variable="b" expression="b+0"/>
+                    </then>
+                    <else>
+                        <if expression="c=&quot;Yaq&quot;">
+                            <then>
+                                <assign variable="b" expression="b-2"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;Bunday juap joq&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+            <output expression="&quot;Algoritm bitti&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
